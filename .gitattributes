@@ -1,0 +1,15 @@
+# 文本文件统一 LF；JSX 保持 CRLF（Photoshop / AE 读取要求）；二进制保持二进制
+* text=auto eol=lf
+
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+
+*.jsx -text
+
+*.png binary
+*.jpg binary
+*.aep binary
+*.wav binary
+*.mp4 binary

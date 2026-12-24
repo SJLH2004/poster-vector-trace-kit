@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物
+out/
+frames/
+*.aep.bak
+*.log
+
+# 媒体资产不入库
+*.tif
+*.tiff
+*.mp4
+*.wav
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
